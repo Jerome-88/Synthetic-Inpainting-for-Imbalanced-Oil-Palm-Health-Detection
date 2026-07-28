@@ -1,0 +1,54 @@
+{
+  "weights": "C:/research/yolo_format_2/runs/mopad_yolov8m_B2/weights/best.pt",
+  "data": "C:/research/yolo_format_2/MOPAD_YOLO_B2/data.yaml",
+  "run_name": "expB2_internal_metrics",
+  "overall": {
+    "precision_mean": 0.9959697587733348,
+    "recall_mean": 0.9968119082338426,
+    "map50": 0.9949578576617973,
+    "map50_95": 0.9824363591219359
+  },
+  "per_class": {
+    "Dead": {
+      "class_id": 0,
+      "precision": 0.9962101344785573,
+      "recall": 1.0,
+      "f1": 0.9981014696519249,
+      "ap50": 0.995,
+      "ap50_95": 0.9939180327868853
+    },
+    "Healthy": {
+      "class_id": 1,
+      "precision": 0.9972757912561151,
+      "recall": 0.9968252692493168,
+      "f1": 0.9970504793600901,
+      "ap50": 0.9949856547265855,
+      "ap50_95": 0.9937900705651256
+    },
+    "Mismanaged": {
+      "class_id": 2,
+      "precision": 0.9956973579795009,
+      "recall": 1.0,
+      "f1": 0.9978440408294896,
+      "ap50": 0.995,
+      "ap50_95": 0.9548497262530654
+    },
+    "Smallish": {
+      "class_id": 3,
+      "precision": 0.9979645361499541,
+      "recall": 0.9945000222854593,
+      "f1": 0.9962292671550161,
+      "ap50": 0.994950692405931,
+      "ap50_95": 0.979982060366763
+    },
+    "Yellowish": {
+      "class_id": 4,
+      "precision": 0.9927009740025469,
+      "recall": 0.9927342496344367,
+      "f1": 0.9927176115396442,
+      "ap50": 0.9948529411764707,
+      "ap50_95": 0.9896419056378404
+    }
+  },
+  "save_dir": "C:\\research\\yolo_format_2\\runs\\expB2_internal_metrics"
+}
