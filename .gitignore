@@ -12,6 +12,10 @@
 *.pdf
 docs/references/
 
+# Briefing internal untuk dosen -- bukan buat repo publik
+docs/BRIEFING_UNTUK_DOSEN.md
+docs/BRIEFING_UNTUK_DOSEN.docx
+
 # Log training mentah
 /results/logs/
 *.log
