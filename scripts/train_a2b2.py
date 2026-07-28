@@ -11,7 +11,7 @@ Exp A2 vs Exp B2 adalah komposisi data training. Val SAMA untuk keduanya
 """
 
 BASE_CONFIG = {
-    "model": "C:/research/yolo_format_2/yolov8m.pt",
+    "model": "C:/research/yolo_format_2/weights/yolov8m.pt",
     "epochs": 100,
     "patience": 20,
     "batch": 8,
@@ -58,12 +58,12 @@ BASE_CONFIG = {
 
 RUNS = [
     {
-        "data": "C:/research/yolo_format_2/MOPAD_YOLO_A2/data.yaml",
+        "data": "C:/research/yolo_format_2/data/MOPAD_YOLO_A2/data.yaml",
         "project": "C:/research/yolo_format_2/runs",
         "name": "mopad_yolov8m_A2",
     },
     {
-        "data": "C:/research/yolo_format_2/MOPAD_YOLO_B2/data.yaml",
+        "data": "C:/research/yolo_format_2/data/MOPAD_YOLO_B2/data.yaml",
         "project": "C:/research/yolo_format_2/runs",
         "name": "mopad_yolov8m_B2",
     },

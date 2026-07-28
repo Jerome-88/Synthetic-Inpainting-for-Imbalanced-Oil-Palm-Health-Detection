@@ -18,8 +18,8 @@ from pathlib import Path
 import yaml
 
 CONFIG = {
-    "original_dataset": Path("C:/research/yolo_format_2/train"),
-    "output_dir": Path("C:/research/yolo_format_2/MOPAD_YOLO_baseline"),
+    "original_dataset": Path("C:/research/yolo_format_2/data/train"),
+    "output_dir": Path("C:/research/yolo_format_2/data/MOPAD_YOLO_baseline"),
     "val_split": 0.15,
     "random_seed": 42,
     "class_names": ["Dead", "Healthy", "Mismanaged", "Smallish", "Yellowish"],

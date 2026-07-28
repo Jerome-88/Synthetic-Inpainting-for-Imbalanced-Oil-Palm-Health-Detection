@@ -2,15 +2,15 @@
 MOPAD-YOLO | Fix Grass->Mismanaged mislabeling bug in palm_validation (Site 1 external set)
 Jerome Maxcellino Budianto - BINUS University
 
-Bug ditemukan: category_id=3 di coco/annotations/instances_train2017.json diberi nama "Grass",
-tapi jumlahnya (319) cocok PERSIS dengan angka "Mismanaged palm" di Table 1 Zheng et al. (2021)
-untuk Site 1 training dataset. Confirmed: "Grass" adalah "Mismanaged" yang salah nama saat
-data ini dikonversi ke format COCO -- bukan kelas rumput/background sungguhan.
+Bug ditemukan: category_id=3 di data/coco/annotations/instances_train2017.json diberi nama
+"Grass", tapi jumlahnya (319) cocok PERSIS dengan angka "Mismanaged palm" di Table 1 Zheng
+et al. (2021) untuk Site 1 training dataset. Confirmed: "Grass" adalah "Mismanaged" yang salah
+nama saat data ini dikonversi ke format COCO -- bukan kelas rumput/background sungguhan.
 
-Script konversi asli (coba.ipynb, convert_coco_to_yolo) men-skip category_id==3, sehingga
-Mismanaged tidak pernah ikut tervalidasi ke data eksternal. Script ini memperbaikinya:
-category_id 3 ("Grass") dipetakan ke class_id 2 (Mismanaged), lalu semua label di
-palm_validation/labels/val/ di-regenerate ulang.
+Script konversi asli (notebooks/04_build_external_validation_set.ipynb, convert_coco_to_yolo)
+men-skip category_id==3, sehingga Mismanaged tidak pernah ikut tervalidasi ke data eksternal.
+Script ini memperbaikinya: category_id 3 ("Grass") dipetakan ke class_id 2 (Mismanaged), lalu
+semua label di data/palm_validation/labels/val/ di-regenerate ulang.
 """
 
 import json
@@ -92,6 +92,6 @@ def convert_coco_to_yolo_fixed(json_path: str, output_dir: str = "palm_validatio
 
 if __name__ == "__main__":
     convert_coco_to_yolo_fixed(
-        json_path="coco/annotations/instances_train2017.json",
-        output_dir="palm_validation",
+        json_path="data/coco/annotations/instances_train2017.json",
+        output_dir="data/palm_validation",
     )

@@ -3,18 +3,18 @@ MOPAD-YOLO | Exp A - YOLOv8m Baseline Training (no synthetic augmentation)
 Jerome Maxcellino Budianto - BINUS University
 
 Implementasi PRD_MOPAD_YOLO_Paper.md Section 3, Exp A:
-Hyperparameter DIBUAT IDENTIK dengan Exp B (train.ipynb / TRAIN_CONFIG) --
-satu-satunya perbedaan adalah dataset (original only, tanpa 1713 gambar sintetis).
+Hyperparameter DIBUAT IDENTIK dengan Exp B (notebooks/03_train_expB_with_synthetic.ipynb /
+TRAIN_CONFIG) -- satu-satunya perbedaan adalah dataset (original only, tanpa 1713 gambar sintetis).
 
 Jalankan:
-    "C:/Users/LENOVO/anaconda3/envs/mopad_gpu/python.exe" train_baseline.py
+    "C:/Users/LENOVO/anaconda3/envs/mopad_gpu/python.exe" scripts/train_baseline.py
 """
 
 TRAIN_CONFIG = {
-    "model": "C:/research/yolo_format_2/yolov8m.pt",
+    "model": "C:/research/yolo_format_2/weights/yolov8m.pt",
 
     # Dataset -- BEDA dari Exp B: pakai MOPAD_YOLO_baseline (original only)
-    "data": "C:/research/yolo_format_2/MOPAD_YOLO_baseline/data.yaml",
+    "data": "C:/research/yolo_format_2/data/MOPAD_YOLO_baseline/data.yaml",
     "project": "C:/research/yolo_format_2/runs",
     "name": "mopad_yolov8m_baseline",
 

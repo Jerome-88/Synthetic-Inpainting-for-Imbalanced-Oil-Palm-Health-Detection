@@ -56,7 +56,7 @@ def read_results_csv(run_name):
 
 md("""## 1. Distribusi Kelas Sebelum dan Sesudah Augmentasi Sintetis
 
-Sumber: `train/labels/` (original) dan `Output_Batches/*/synth_labels/` (sintetis).""")
+Sumber: `data/train/labels/` (original) dan `data/Output_Batches/*/synth_labels/` (sintetis).""")
 
 code("""before = {"Dead": 234, "Healthy": 89958, "Mismanaged": 431, "Smallish": 26644, "Yellowish": 1473}
 after_added = {"Dead": 8292, "Healthy": 65760, "Mismanaged": 8371, "Smallish": 21080, "Yellowish": 9575}
@@ -163,14 +163,14 @@ Angka dari file JSON hasil `extract_metrics.py`, dengan label Mismanaged yang su
 (lihat `fix_mismanaged_labels.py`).""")
 
 code("""def load_json(name):
-    with open(BASE / f"{name}.json") as f:
+    with open(BASE / "results" / "metrics" / f"{name}.json") as f:
         return json.load(f)
 
 runs_external = {
-    "Exp A": "expA_external_metrics_fixed",
-    "Exp B": "expB_external_metrics_fixed",
-    "Exp A2": "expA2_external_metrics",
-    "Exp B2": "expB2_external_metrics",
+    "Exp A": "expA_external",
+    "Exp B": "expB_external",
+    "Exp A2": "expA2_external",
+    "Exp B2": "expB2_external",
 }
 
 class_names = ["Dead", "Healthy", "Mismanaged", "Smallish", "Yellowish"]
@@ -205,7 +205,7 @@ md("""## 6. Epoch-Sweep: Performa Eksternal Sepanjang Training
 Checkpoint Exp A dan Exp B (v1) pada epoch 10/30/50/70/90/best, dievaluasi ke data eksternal
 Site 1 (label Mismanaged sudah diperbaiki).""")
 
-code("""with open(BASE / "epoch_sweep_external.json") as f:
+code("""with open(BASE / "results" / "metrics" / "epoch_sweep_external.json") as f:
     sweep = json.load(f)
 
 fig, ax = plt.subplots(figsize=(7, 4.5))
@@ -238,11 +238,11 @@ md("""## 7. Ringkasan Akhir
 Baseline tanpa data sintetis konsisten unggul di validasi eksternal pada kedua desain eksperimen,
 meskipun performa internal antar keduanya nyaris tidak berbeda (atau sedikit lebih tinggi untuk
 varian +sintetis pada Eksperimen 1, yang diduga disebabkan oleh leakage antara gambar asli dan
-turunan sintetisnya -- lihat `paper_assets/finding_near_duplicate_leakage.md`).""")
+turunan sintetisnya -- lihat `docs/finding_near_duplicate_leakage.md`).""")
 
 nb["cells"] = cells
 
-out_path = "C:/research/yolo_format_2/hasil_eksperimen.ipynb"
+out_path = "C:/research/yolo_format_2/notebooks/hasil_eksperimen.ipynb"
 
 from nbclient import NotebookClient
 

@@ -3,16 +3,16 @@ MOPAD-YOLO | Bounding Box Visualizer
 Jerome Maxcellino Budianto - BINUS University
 
 Cara pakai:
-    python visualize_bbox.py --images_dir <folder_images> --labels_dir <folder_labels>
+    python scripts/visualize_bbox.py --images_dir <folder_images> --labels_dir <folder_labels>
 
 Contoh:
-    python visualize_bbox.py --images_dir palm_validation/images/val --labels_dir palm_validation/labels/val
+    python scripts/visualize_bbox.py --images_dir data/palm_validation/images/val --labels_dir data/palm_validation/labels/val
 
 Navigasi:
     → / D       : Next image
     ← / A       : Previous image
     R           : Random image
-    S           : Save screenshot ke folder 'bbox_output/'
+    S           : Save screenshot ke folder 'data/bbox_output/'
     Q / ESC     : Quit
 """
 
@@ -207,13 +207,13 @@ def main(images_dir: str, labels_dir: str, save_dir: str = "bbox_output"):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="MOPAD-YOLO BBox Visualizer")
     parser.add_argument("--images_dir", type=str,
-                        default="palm_validation/images/val",
+                        default="data/palm_validation/images/val",
                         help="Folder gambar (jpg/png)")
     parser.add_argument("--labels_dir", type=str,
-                        default="palm_validation/labels/val",
+                        default="data/palm_validation/labels/val",
                         help="Folder label YOLO (.txt)")
     parser.add_argument("--save_dir",   type=str,
-                        default="bbox_output",
+                        default="data/bbox_output",
                         help="Folder output screenshot (tekan S)")
     args = parser.parse_args()
 

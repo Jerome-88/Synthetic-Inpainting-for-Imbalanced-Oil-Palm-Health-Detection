@@ -21,14 +21,14 @@ from pathlib import Path
 
 import yaml
 
-ORIGINAL_DIR = Path("C:/research/yolo_format_2/train")          # 1803 gambar asli
-FIXED_VAL_DIR = Path("C:/research/yolo_format_2/val")            # 500 gambar asli (fixed val)
+ORIGINAL_DIR = Path("C:/research/yolo_format_2/data/train")          # 1803 gambar asli
+FIXED_VAL_DIR = Path("C:/research/yolo_format_2/data/val")            # 500 gambar asli (fixed val)
 SYN_BATCHES = {
     "Batch_0_Dead":       {"class_id": 0, "img_folder": "synth_images", "lbl_folder": "synth_labels"},
     "Batch_2_Mismanaged": {"class_id": 2, "img_folder": "synth_images", "lbl_folder": "synth_labels"},
     "Batch_4_Yellowish":  {"class_id": 4, "img_folder": "synth_images", "lbl_folder": "synth_labels"},
 }
-SYN_ROOT = Path("C:/research/yolo_format_2/Output_Batches")
+SYN_ROOT = Path("C:/research/yolo_format_2/data/Output_Batches")
 
 CLASS_NAMES = ["Dead", "Healthy", "Mismanaged", "Smallish", "Yellowish"]
 IMG_EXTS = {".jpg", ".jpeg", ".png", ".bmp", ".tiff"}
@@ -55,7 +55,7 @@ def build_common_val(out_dir: Path):
 
 
 def build_exp_a2():
-    out_dir = Path("C:/research/yolo_format_2/MOPAD_YOLO_A2")
+    out_dir = Path("C:/research/yolo_format_2/data/MOPAD_YOLO_A2")
     print("=== Membangun Exp A2 (full 1803 original, val fixed 500) ===")
 
     img_out = out_dir / "train" / "images"
@@ -80,7 +80,7 @@ def build_exp_a2():
 
 
 def build_exp_b2():
-    out_dir = Path("C:/research/yolo_format_2/MOPAD_YOLO_B2")
+    out_dir = Path("C:/research/yolo_format_2/data/MOPAD_YOLO_B2")
     print("\n=== Membangun Exp B2 (1803 original + 1713 sintetis, val fixed 500) ===")
 
     img_out = out_dir / "train" / "images"

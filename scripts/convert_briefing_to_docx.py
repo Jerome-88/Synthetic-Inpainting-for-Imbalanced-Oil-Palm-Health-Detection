@@ -1,5 +1,5 @@
 """
-Konversi paper_assets/BRIEFING_UNTUK_DOSEN.md ke format Word (.docx).
+Konversi docs/BRIEFING_UNTUK_DOSEN.md ke format Word (.docx).
 Parser markdown sederhana khusus untuk struktur dokumen ini (heading, bold, tabel,
 blockquote, bullet list, garis pemisah) -- bukan parser markdown umum.
 """
@@ -157,6 +157,6 @@ def convert(md_path, docx_path):
 
 if __name__ == "__main__":
     convert(
-        "C:/research/yolo_format_2/paper_assets/BRIEFING_UNTUK_DOSEN.md",
-        "C:/research/yolo_format_2/paper_assets/BRIEFING_UNTUK_DOSEN.docx",
+        "C:/research/yolo_format_2/docs/BRIEFING_UNTUK_DOSEN.md",
+        "C:/research/yolo_format_2/docs/BRIEFING_UNTUK_DOSEN.docx",
     )

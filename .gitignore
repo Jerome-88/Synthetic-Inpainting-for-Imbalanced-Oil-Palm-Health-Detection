@@ -1,29 +1,23 @@
 # Dataset images (jutaan file, puluhan GB -- gak cocok buat git)
-/train/
-/val/
-/val2/
-/palm_validation/
-/coco/
-/MOPAD_YOLO/
-/MOPAD_YOLO_A2/
-/MOPAD_YOLO_B2/
-/MOPAD_YOLO_baseline/
-/Output_Batches/
-/labels_2/
-/bbox_output/
+/data/
 
 # Training outputs (weights, prediction images, dll -- besar)
 /runs/
 
 # Model weights
+/weights/
 *.pt
 
 # Paper sumber (hak cipta -- Zheng et al. 2021, Thapa et al. 2025) + hasil ekstraksi teksnya
 *.pdf
-paper_assets/references/
+docs/references/
 
 # Log training mentah
+/results/logs/
 *.log
+
+# File scratch/percobaan, bukan bagian dari eksperimen
+/scratch/
 
 # Environment lokal
 .conda/

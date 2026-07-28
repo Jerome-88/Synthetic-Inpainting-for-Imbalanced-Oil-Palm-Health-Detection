@@ -17,7 +17,7 @@ EXPERIMENTS = {
     "Exp A": "C:/research/yolo_format_2/runs/mopad_yolov8m_baseline/weights",
     "Exp B": "C:/research/yolo_format_2/runs/mopad_yolov8m/weights",
 }
-DATA_YAML = "C:/research/yolo_format_2/palm_validation/data.yaml"
+DATA_YAML = "C:/research/yolo_format_2/data/palm_validation/data.yaml"
 
 
 def run():
@@ -36,7 +36,7 @@ def run():
             }
             print(f"{exp_name} {ckpt}: mAP50={r.box.map50:.4f}")
 
-    out_path = "C:/research/yolo_format_2/epoch_sweep_external.json"
+    out_path = "C:/research/yolo_format_2/results/metrics/epoch_sweep_external.json"
     with open(out_path, "w") as f:
         json.dump(results, f, indent=2)
     print(f"\nSaved -> {out_path}")
