@@ -1,11 +1,4 @@
-"""
-MOPAD-YOLO | Epoch-sweep external validation
-Jerome Maxcellino Budianto - BINUS University
-
-Evaluasi checkpoint per-epoch (10/30/50/70/90/best) dari Exp A dan Exp B (v1) ke data eksternal
-Site 1, memakai label yang sudah diperbaiki (Grass -> Mismanaged, fix_mismanaged_labels.py).
-Hasil disimpan ke JSON supaya bisa dipakai ulang tanpa perlu re-run evaluasi setiap kali.
-"""
+"""Evaluasi checkpoint per-epoch (10/30/50/70/90/best) Exp A & Exp B ke data eksternal Site 1."""
 
 import json
 from pathlib import Path

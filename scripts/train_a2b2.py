@@ -1,14 +1,4 @@
-"""
-MOPAD-YOLO | Exp A2 & Exp B2 Training (sequential)
-Jerome Maxcellino Budianto - BINUS University
-
-Menjalankan Exp A2 (baseline, replikasi split Thapa et al.) lalu Exp B2 (+sintetis)
-secara berurutan dalam 1 proses, supaya tidak rebutan GPU (VRAM 8GB, single device).
-
-Hyperparameter IDENTIK dengan Exp A & Exp B (v1) -- satu-satunya perbedaan
-Exp A2 vs Exp B2 adalah komposisi data training. Val SAMA untuk keduanya
-(folder val/, 500 gambar, sudah terverifikasi bebas leakage kembaran sintetis).
-"""
+"""Training Exp A2 lalu Exp B2 berurutan (1 proses, GPU 8GB single device). Hyperparameter identik dengan Exp A/B v1 -- yang beda cuma komposisi data training."""
 
 BASE_CONFIG = {
     "model": "C:/research/yolo_format_2/weights/yolov8m.pt",
@@ -73,10 +63,8 @@ RUNS = [
 def train_one(cfg: dict):
     from ultralytics import YOLO
 
-    print("=" * 60)
     print(f"MULAI TRAINING: {cfg['name']}")
     print(f"Dataset: {cfg['data']}")
-    print("=" * 60)
 
     model = YOLO(cfg["model"])
     train_kwargs = {k: v for k, v in cfg.items() if k not in ("model",)}

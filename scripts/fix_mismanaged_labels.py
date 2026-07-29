@@ -1,17 +1,6 @@
-"""
-MOPAD-YOLO | Fix Grass->Mismanaged mislabeling bug in palm_validation (Site 1 external set)
-Jerome Maxcellino Budianto - BINUS University
-
-Bug ditemukan: category_id=3 di data/coco/annotations/instances_train2017.json diberi nama
-"Grass", tapi jumlahnya (319) cocok PERSIS dengan angka "Mismanaged palm" di Table 1 Zheng
-et al. (2021) untuk Site 1 training dataset. Confirmed: "Grass" adalah "Mismanaged" yang salah
-nama saat data ini dikonversi ke format COCO -- bukan kelas rumput/background sungguhan.
-
-Script konversi asli (notebooks/04_build_external_validation_set.ipynb, convert_coco_to_yolo)
-men-skip category_id==3, sehingga Mismanaged tidak pernah ikut tervalidasi ke data eksternal.
-Script ini memperbaikinya: category_id 3 ("Grass") dipetakan ke class_id 2 (Mismanaged), lalu
-semua label di data/palm_validation/labels/val/ di-regenerate ulang.
-"""
+"""Perbaiki bug label: category_id=3 ("Grass") di data eksternal sebenarnya Mismanaged
+(cocok persis dengan Table 1 Zheng et al. 2021), tapi di-skip oleh convert_coco_to_yolo
+di notebooks/04_build_external_validation_set.ipynb. Regenerate ulang label palm_validation/labels/val/."""
 
 import json
 from pathlib import Path

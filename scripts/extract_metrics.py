@@ -1,10 +1,4 @@
-"""
-MOPAD-YOLO | Per-class Metric Extractor
-Jerome Maxcellino Budianto - BINUS University
-
-Implementasi PRD_MOPAD_YOLO_Paper.md Section 3 (Exp B) & Section 4 (Ablation table):
-Ekstrak Precision, Recall, F1, AP50, AP50-95 PER KELAS dari sebuah model .pt
-yang sudah dievaluasi (bukan cuma rata-rata seperti di notebook lama).
+"""Ekstrak Precision/Recall/F1/AP50/AP50-95 per kelas dari model .pt yang sudah dievaluasi.
 
 Jalankan:
     python extract_metrics.py --weights <path/to/best.pt> --data <path/to/data.yaml> \

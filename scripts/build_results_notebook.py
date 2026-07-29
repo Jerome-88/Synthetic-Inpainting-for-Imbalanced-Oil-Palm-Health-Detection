@@ -1,10 +1,6 @@
-"""
-Membuat notebook hasil_eksperimen.ipynb yang me-load dan menampilkan semua hasil eksperimen
-(training curves, confusion matrix, tabel metrik) dari file yang sudah dihasilkan sebelumnya.
-Notebook ini dieksekusi otomatis di akhir script supaya output-nya sudah tersimpan saat dibuka.
+"""Bangun notebooks/hasil_eksperimen.ipynb dari hasil training/evaluasi yang sudah ada, lalu eksekusi.
 
-Catatan: tidak memakai pandas karena diblokir Application Control policy di mesin ini
-(DLL load failed). Semua tabel dibaca/ditampilkan pakai csv + dict bawaan Python.
+Tidak memakai pandas -- diblokir Application Control policy di mesin ini (DLL load failed).
 """
 
 import nbformat as nbf

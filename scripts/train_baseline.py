@@ -1,31 +1,15 @@
-"""
-MOPAD-YOLO | Exp A - YOLOv8m Baseline Training (no synthetic augmentation)
-Jerome Maxcellino Budianto - BINUS University
-
-Implementasi PRD_MOPAD_YOLO_Paper.md Section 3, Exp A:
-Hyperparameter DIBUAT IDENTIK dengan Exp B (notebooks/03_train_expB_with_synthetic.ipynb /
-TRAIN_CONFIG) -- satu-satunya perbedaan adalah dataset (original only, tanpa 1713 gambar sintetis).
-
-Jalankan:
-    "C:/Users/LENOVO/anaconda3/envs/mopad_gpu/python.exe" scripts/train_baseline.py
-"""
+"""Training Exp A (baseline, tanpa sintetis). Hyperparameter identik dengan Exp B (notebooks/03_train_expB_with_synthetic.ipynb) -- satu-satunya beda adalah dataset."""
 
 TRAIN_CONFIG = {
     "model": "C:/research/yolo_format_2/weights/yolov8m.pt",
-
-    # Dataset -- BEDA dari Exp B: pakai MOPAD_YOLO_baseline (original only)
     "data": "C:/research/yolo_format_2/data/MOPAD_YOLO_baseline/data.yaml",
     "project": "C:/research/yolo_format_2/runs",
     "name": "mopad_yolov8m_baseline",
-
-    # Training hyperparameters -- IDENTIK dengan Exp B
     "epochs": 100,
     "patience": 20,
     "batch": 8,
     "imgsz": 640,
     "workers": 4,
-
-    # Optimizer -- IDENTIK dengan Exp B
     "optimizer": "AdamW",
     "lr0": 0.001,
     "lrf": 0.01,
@@ -34,8 +18,6 @@ TRAIN_CONFIG = {
     "warmup_epochs": 3.0,
     "warmup_momentum": 0.8,
     "warmup_bias_lr": 0.1,
-
-    # Augmentasi -- IDENTIK dengan Exp B (PRD eksplisit minta ini SAMA PERSIS)
     "hsv_h": 0.015,
     "hsv_s": 0.5,
     "hsv_v": 0.3,
@@ -48,17 +30,11 @@ TRAIN_CONFIG = {
     "mosaic": 0.8,
     "mixup": 0.1,
     "copy_paste": 0.1,
-
-    # Loss weights -- IDENTIK dengan Exp B
     "box": 7.5,
     "cls": 0.5,
     "dfl": 1.5,
-
-    # Hardware
     "device": "0",
     "amp": True,
-
-    # Lain-lain -- IDENTIK dengan Exp B
     "save": True,
     "save_period": 10,
     "val": True,
@@ -119,7 +95,6 @@ def train(cfg: dict):
     from ultralytics import YOLO
 
     print("MOPAD YOLOv8m -- Exp A Baseline Training (original data only)")
-    print("=" * 60)
     print(f"Model  : {cfg['model']}")
     print(f"Dataset: {cfg['data']}")
     print(f"Epochs : {cfg['epochs']}")

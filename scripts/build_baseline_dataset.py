@@ -1,15 +1,4 @@
-"""
-MOPAD-YOLO | Exp A Baseline Dataset Builder
-Jerome Maxcellino Budianto - BINUS University
-
-Membangun dataset baseline (Exp A) SESUAI PRD_MOPAD_YOLO_Paper.md Section 3:
-  - HANYA data original (1803 gambar), TANPA 1713 gambar sintetis.
-  - Split 85/15 random shuffle, seed=42 (konsisten dengan seed di mopad_pipeline.ipynb).
-  - Output: MOPAD_YOLO_baseline/{train,val}/{images,labels} + data.yaml
-
-Tujuan: titik pembanding (baseline) untuk mengukur kontribusi nyata dari
-pipeline synthetic inpainting (Exp B).
-"""
+"""Bangun dataset Exp A (baseline): data original saja, split 85/15 seed=42."""
 
 import random
 import shutil
@@ -130,7 +119,6 @@ def generate_yaml(cfg: dict) -> Path:
         yaml.dump(data, f, default_flow_style=False, sort_keys=False)
 
     print(f"\ndata.yaml:")
-    print("  " + "-" * 38)
     with open(yaml_path) as f:
         print("  " + f.read().replace("\n", "\n  "))
     return yaml_path

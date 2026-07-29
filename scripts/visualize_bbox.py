@@ -1,6 +1,4 @@
-"""
-MOPAD-YOLO | Bounding Box Visualizer
-Jerome Maxcellino Budianto - BINUS University
+"""Visualisasi bounding box YOLO di atas gambar (navigasi next/prev/random, save screenshot).
 
 Cara pakai:
     python scripts/visualize_bbox.py --images_dir <folder_images> --labels_dir <folder_labels>
@@ -8,12 +6,7 @@ Cara pakai:
 Contoh:
     python scripts/visualize_bbox.py --images_dir data/palm_validation/images/val --labels_dir data/palm_validation/labels/val
 
-Navigasi:
-    → / D       : Next image
-    ← / A       : Previous image
-    R           : Random image
-    S           : Save screenshot ke folder 'data/bbox_output/'
-    Q / ESC     : Quit
+Navigasi: D/kanan next, A/kiri previous, R random, S save screenshot, Q/ESC quit.
 """
 
 import cv2
@@ -23,7 +16,6 @@ import argparse
 import random
 import os
 
-# ── Class config ──────────────────────────────────────────────────────────────
 CLASS_NAMES = {
     0: "Dead",
     1: "Healthy",
@@ -32,16 +24,16 @@ CLASS_NAMES = {
     4: "Yellowish",
 }
 
-# BGR colors per class
+# BGR colors per class: merah, hijau, oranye, biru muda, kuning
 CLASS_COLORS = {
-    0: (0,   0,   220),   # Dead       → merah
-    1: (0,   200,  60),   # Healthy    → hijau
-    2: (0,   165, 255),   # Mismanaged → oranye
-    3: (255, 180,   0),   # Smallish   → biru muda
-    4: (0,   220, 220),   # Yellowish  → kuning
+    0: (0,   0,   220),
+    1: (0,   200,  60),
+    2: (0,   165, 255),
+    3: (255, 180,   0),
+    4: (0,   220, 220),
 }
 
-# ── Helpers ───────────────────────────────────────────────────────────────────
+
 def load_labels(label_path: Path):
     """Return list of (class_id, cx, cy, w, h) in normalized coords."""
     boxes = []
@@ -140,7 +132,6 @@ def show_legend(img: np.ndarray) -> np.ndarray:
     return img
 
 
-# ── Main ──────────────────────────────────────────────────────────────────────
 def main(images_dir: str, labels_dir: str, save_dir: str = "bbox_output"):
     images_dir = Path(images_dir)
     labels_dir = Path(labels_dir)
@@ -150,15 +141,11 @@ def main(images_dir: str, labels_dir: str, save_dir: str = "bbox_output"):
     image_files = sorted([p for p in images_dir.iterdir() if p.suffix.lower() in exts])
 
     if not image_files:
-        print(f"❌ Tidak ada gambar di: {images_dir}")
+        print(f"Tidak ada gambar di: {images_dir}")
         return
 
-    print(f"✅ {len(image_files)} gambar ditemukan.")
-    print("─" * 50)
-    print("  → / D  : Next     ← / A  : Previous")
-    print("  R      : Random   S      : Save screenshot")
-    print("  Q/ESC  : Quit")
-    print("─" * 50)
+    print(f"{len(image_files)} gambar ditemukan.")
+    print("D/kanan next, A/kiri previous, R random, S save, Q/ESC quit")
 
     idx = 0
     while True:
@@ -167,7 +154,7 @@ def main(images_dir: str, labels_dir: str, save_dir: str = "bbox_output"):
 
         img = cv2.imread(str(img_path))
         if img is None:
-            print(f"⚠️  Tidak bisa baca: {img_path.name}")
+            print(f"Tidak bisa baca: {img_path.name}")
             idx = (idx + 1) % len(image_files)
             continue
 
@@ -185,25 +172,24 @@ def main(images_dir: str, labels_dir: str, save_dir: str = "bbox_output"):
         cv2.imshow("MOPAD-YOLO | BBox Checker", img)
         key = cv2.waitKey(0) & 0xFF
 
-        if key in (ord('q'), 27):          # Q / ESC → quit
+        if key in (ord('q'), 27):          # Q / ESC: quit
             break
-        elif key in (ord('d'), 83, 3):     # D / → → next
+        elif key in (ord('d'), 83, 3):     # D / right arrow: next
             idx = (idx + 1) % len(image_files)
-        elif key in (ord('a'), 81, 2):     # A / ← → prev
+        elif key in (ord('a'), 81, 2):     # A / left arrow: prev
             idx = (idx - 1) % len(image_files)
-        elif key == ord('r'):              # R → random
+        elif key == ord('r'):              # R: random
             idx = random.randint(0, len(image_files) - 1)
-        elif key == ord('s'):              # S → save
+        elif key == ord('s'):              # S: save
             save_path.mkdir(exist_ok=True)
             out_file = save_path / img_path.name
             cv2.imwrite(str(out_file), img)
-            print(f"💾 Saved → {out_file}")
+            print(f"Saved: {out_file}")
 
     cv2.destroyAllWindows()
-    print("👋 Selesai.")
+    print("Selesai.")
 
 
-# ── CLI ───────────────────────────────────────────────────────────────────────
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description="MOPAD-YOLO BBox Visualizer")
     parser.add_argument("--images_dir", type=str,

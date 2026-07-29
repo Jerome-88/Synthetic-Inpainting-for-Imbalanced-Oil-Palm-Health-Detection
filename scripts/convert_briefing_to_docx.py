@@ -1,8 +1,4 @@
-"""
-Konversi docs/BRIEFING_UNTUK_DOSEN.md ke format Word (.docx).
-Parser markdown sederhana khusus untuk struktur dokumen ini (heading, bold, tabel,
-blockquote, bullet list, garis pemisah) -- bukan parser markdown umum.
-"""
+"""Konversi docs/BRIEFING_UNTUK_DOSEN.md ke .docx. Parser markdown khusus untuk struktur dokumen ini, bukan parser umum."""
 
 import re
 

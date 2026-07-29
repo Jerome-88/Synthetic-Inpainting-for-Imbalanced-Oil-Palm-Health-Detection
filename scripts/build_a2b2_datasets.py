@@ -1,20 +1,4 @@
-"""
-MOPAD-YOLO | Exp A2 & Exp B2 Dataset Builder
-Jerome Maxcellino Budianto - BINUS University
-
-Membangun dataset Exp A2 & Exp B2 sesuai kesepakatan diskusi:
-  - Val SAMA untuk keduanya: folder val/ (500 gambar, fixed, sudah terverifikasi
-    0% overlap dengan sumber gambar sintetis manapun).
-  - Exp A2 training: SEMUA 1803 gambar original (tidak di-split lagi -- val terpisah).
-    Ini replikasi persis setup Thapa et al. (2025): 1803 train / 500 val.
-  - Exp B2 training: 1803 original + 1713 sintetis = 3516 gambar.
-
-Tujuan: (1) perbandingan Exp A2 vs Exp B2 yang 100% adil (val identik),
-        (2) bebas dari mekanisme leakage "kembaran asli-sintetis" (val tidak
-            pernah jadi sumber generate sintetis manapun -- sudah diverifikasi),
-        (3) Exp A2 bisa dibandingkan langsung ke baseline F1 99.6%/mAP 99.0%
-            yang dilaporkan Thapa et al.
-"""
+"""Bangun dataset Exp A2/B2: val fixed 500 gambar dibagi bareng, bebas leakage kembaran asli-sintetis."""
 
 import shutil
 from pathlib import Path
@@ -56,7 +40,7 @@ def build_common_val(out_dir: Path):
 
 def build_exp_a2():
     out_dir = Path("C:/research/yolo_format_2/data/MOPAD_YOLO_A2")
-    print("=== Membangun Exp A2 (full 1803 original, val fixed 500) ===")
+    print("Membangun Exp A2 (full 1803 original, val fixed 500)")
 
     img_out = out_dir / "train" / "images"
     lbl_out = out_dir / "train" / "labels"
@@ -81,7 +65,7 @@ def build_exp_a2():
 
 def build_exp_b2():
     out_dir = Path("C:/research/yolo_format_2/data/MOPAD_YOLO_B2")
-    print("\n=== Membangun Exp B2 (1803 original + 1713 sintetis, val fixed 500) ===")
+    print("\nMembangun Exp B2 (1803 original + 1713 sintetis, val fixed 500)")
 
     img_out = out_dir / "train" / "images"
     lbl_out = out_dir / "train" / "labels"
