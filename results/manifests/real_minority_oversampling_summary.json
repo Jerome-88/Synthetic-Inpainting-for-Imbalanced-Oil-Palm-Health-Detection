@@ -1,0 +1,36 @@
+{
+  "selection_seed": 42,
+  "original_images": 1803,
+  "added_real_duplicates": 1713,
+  "total_train_images": 3516,
+  "validation_images": 500,
+  "sampling_quotas": {
+    "Dead": 568,
+    "Mismanaged": 573,
+    "Yellowish": 572
+  },
+  "positive_source_images": {
+    "Dead": 164,
+    "Mismanaged": 150,
+    "Yellowish": 843
+  },
+  "unique_duplicated_sources": 810,
+  "maximum_repeats_of_one_source": 8,
+  "added_box_counts": {
+    "Dead": 882,
+    "Healthy": 70961,
+    "Mismanaged": 1758,
+    "Smallish": 33400,
+    "Yellowish": 1489
+  },
+  "total_train_box_counts": {
+    "Dead": 1116,
+    "Healthy": 160919,
+    "Mismanaged": 2189,
+    "Smallish": 60044,
+    "Yellowish": 2962
+  },
+  "file_materialization": {
+    "hardlink": 8032
+  }
+}

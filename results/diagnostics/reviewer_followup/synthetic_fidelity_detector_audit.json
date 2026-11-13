@@ -1,0 +1,134 @@
+{
+  "runs": [
+    {
+      "seed": 123,
+      "model": "Condition A, Site 2 real-only",
+      "confidence": 0.25,
+      "matching_iou": 0.5,
+      "counts": {
+        "Dead": {
+          "total": 8061,
+          "target": 10,
+          "healthy": 6544,
+          "other": 306,
+          "not_detected": 1201
+        },
+        "Mismanaged": {
+          "total": 8035,
+          "target": 4,
+          "healthy": 6621,
+          "other": 186,
+          "not_detected": 1224
+        },
+        "Yellowish": {
+          "total": 8102,
+          "target": 165,
+          "healthy": 6881,
+          "other": 191,
+          "not_detected": 865
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "model": "Condition A, Site 2 real-only",
+      "confidence": 0.25,
+      "matching_iou": 0.5,
+      "counts": {
+        "Dead": {
+          "total": 8061,
+          "target": 12,
+          "healthy": 6538,
+          "other": 319,
+          "not_detected": 1192
+        },
+        "Mismanaged": {
+          "total": 8035,
+          "target": 5,
+          "healthy": 6669,
+          "other": 174,
+          "not_detected": 1187
+        },
+        "Yellowish": {
+          "total": 8102,
+          "target": 203,
+          "healthy": 6876,
+          "other": 183,
+          "not_detected": 840
+        }
+      }
+    },
+    {
+      "seed": 777,
+      "model": "Condition A, Site 2 real-only",
+      "confidence": 0.25,
+      "matching_iou": 0.5,
+      "counts": {
+        "Dead": {
+          "total": 8061,
+          "target": 18,
+          "healthy": 6579,
+          "other": 248,
+          "not_detected": 1216
+        },
+        "Mismanaged": {
+          "total": 8035,
+          "target": 4,
+          "healthy": 6640,
+          "other": 154,
+          "not_detected": 1237
+        },
+        "Yellowish": {
+          "total": 8102,
+          "target": 225,
+          "healthy": 6838,
+          "other": 180,
+          "not_detected": 859
+        }
+      }
+    }
+  ],
+  "aggregate_three_seed_counts": {
+    "Dead": {
+      "total": 24183,
+      "target": 40,
+      "healthy": 19661,
+      "other": 873,
+      "not_detected": 3609
+    },
+    "Mismanaged": {
+      "total": 24105,
+      "target": 13,
+      "healthy": 19930,
+      "other": 514,
+      "not_detected": 3648
+    },
+    "Yellowish": {
+      "total": 24306,
+      "target": 593,
+      "healthy": 20595,
+      "other": 554,
+      "not_detected": 2564
+    }
+  },
+  "rates": {
+    "Dead": {
+      "target": 0.0016540545010958112,
+      "healthy": 0.8130091386511186,
+      "other": 0.03609973948641608,
+      "not_detected": 0.14923706736136955
+    },
+    "Mismanaged": {
+      "target": 0.0005393071976768306,
+      "healthy": 0.8267994192076332,
+      "other": 0.02132337689276084,
+      "not_detected": 0.15133789670192907
+    },
+    "Yellowish": {
+      "target": 0.02439726816423928,
+      "healthy": 0.8473216489755616,
+      "other": 0.022792726075866042,
+      "not_detected": 0.10548835678433309
+    }
+  }
+}

@@ -1,0 +1,249 @@
+{
+  "train_images": 1803,
+  "validation_images": 500,
+  "exact_sha256_matches": 0,
+  "perceptual_hash": {
+    "algorithm": "64-bit DCT pHash on 32x32 grayscale images",
+    "validation_with_nearest_hamming_le_5": 28,
+    "validation_with_nearest_hamming_le_10": 121,
+    "nearest_hamming_min": 0,
+    "nearest_hamming_median": 16.0,
+    "nearest_hamming_max": 20
+  },
+  "coordinate_overlap": {
+    "interpretation": "The final two filename tokens are treated as 1024x1024 crop origins within the source dimensions encoded by the first two tokens.",
+    "validation_with_any_overlap": 500,
+    "validation_with_overlap_ge_25pct": 500,
+    "validation_with_overlap_ge_50pct": 500,
+    "validation_with_overlap_ge_75pct": 498,
+    "validation_with_overlap_ge_90pct": 300,
+    "max_overlap_fraction_median": 0.9121766090393066,
+    "max_overlap_fraction_min": 0.7449235916137695,
+    "max_overlap_fraction_max": 0.9941482543945312,
+    "top20_aligned_pixel_correlation_min": 0.9954350920233439,
+    "top20_aligned_pixel_correlation_median": 0.9982408464033095,
+    "top20_aligned_pixel_mae_median": 1.494621455669403
+  },
+  "top20_overlap_similarity": [
+    {
+      "validation_image": "44000_4000_1823_491.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_4000_1821_495.jpg",
+      "nearest_phash_hamming": 0,
+      "max_coordinate_overlap_fraction": 0.9941482543945312,
+      "max_overlap_train": "44000_4000_1821_495.jpg",
+      "overlap_pixels": 1042440,
+      "mae": 1.554926872253418,
+      "correlation": 0.9960910446177682
+    },
+    {
+      "validation_image": "44000_16000_3730_3523.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_3738_3523.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9921875,
+      "max_overlap_train": "44000_16000_3738_3523.jpg",
+      "overlap_pixels": 1040384,
+      "mae": 0.4641686677932739,
+      "correlation": 0.9994906031299101
+    },
+    {
+      "validation_image": "44000_4000_2296_1107.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_4000_2298_1114.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9912242889404297,
+      "max_overlap_train": "44000_4000_2298_1114.jpg",
+      "overlap_pixels": 1039374,
+      "mae": 1.524869441986084,
+      "correlation": 0.9979501111513541
+    },
+    {
+      "validation_image": "44000_4000_2064_3034.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_4000_2067_3042.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9892807006835938,
+      "max_overlap_train": "44000_4000_2067_3042.jpg",
+      "overlap_pixels": 1037336,
+      "mae": 1.4834734201431274,
+      "correlation": 0.9984980084218871
+    },
+    {
+      "validation_image": "52000_20000_3070_2389.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_3073_2379.jpg",
+      "nearest_phash_hamming": 6,
+      "max_coordinate_overlap_fraction": 0.9873332977294922,
+      "max_overlap_train": "52000_20000_3073_2379.jpg",
+      "overlap_pixels": 1035294,
+      "mae": 1.6898400783538818,
+      "correlation": 0.9971685667628286
+    },
+    {
+      "validation_image": "44000_16000_988_688.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_994_680.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9863739013671875,
+      "max_overlap_train": "44000_16000_994_680.jpg",
+      "overlap_pixels": 1034288,
+      "mae": 1.380506157875061,
+      "correlation": 0.9968061159302304
+    },
+    {
+      "validation_image": "44000_16000_1439_2902.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_1444_2911.jpg",
+      "nearest_phash_hamming": 2,
+      "max_coordinate_overlap_fraction": 0.9863710403442383,
+      "max_overlap_train": "44000_16000_1444_2911.jpg",
+      "overlap_pixels": 1034285,
+      "mae": 1.2619119882583618,
+      "correlation": 0.9988600772747029
+    },
+    {
+      "validation_image": "52000_20000_3117_2540.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_3108_2546.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9854030609130859,
+      "max_overlap_train": "52000_20000_3108_2546.jpg",
+      "overlap_pixels": 1033270,
+      "mae": 1.6953020095825195,
+      "correlation": 0.9971811432076829
+    },
+    {
+      "validation_image": "44000_16000_1966_3129.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_1960_3139.jpg",
+      "nearest_phash_hamming": 2,
+      "max_coordinate_overlap_fraction": 0.9844322204589844,
+      "max_overlap_train": "44000_16000_1960_3139.jpg",
+      "overlap_pixels": 1032252,
+      "mae": 1.273056983947754,
+      "correlation": 0.9986984515955936
+    },
+    {
+      "validation_image": "52000_20000_2479_639.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_2470_629.jpg",
+      "nearest_phash_hamming": 2,
+      "max_coordinate_overlap_fraction": 0.9815311431884766,
+      "max_overlap_train": "52000_20000_2470_629.jpg",
+      "overlap_pixels": 1029210,
+      "mae": 1.6679767370224,
+      "correlation": 0.9968833695953158
+    },
+    {
+      "validation_image": "44000_16000_2373_1378.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_2376_1394.jpg",
+      "nearest_phash_hamming": 2,
+      "max_coordinate_overlap_fraction": 0.9814910888671875,
+      "max_overlap_train": "44000_16000_2376_1394.jpg",
+      "overlap_pixels": 1029168,
+      "mae": 1.2385544776916504,
+      "correlation": 0.9959278390919993
+    },
+    {
+      "validation_image": "44000_16000_3639_2976.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_3622_2978.jpg",
+      "nearest_phash_hamming": 6,
+      "max_coordinate_overlap_fraction": 0.9814777374267578,
+      "max_overlap_train": "44000_16000_3622_2978.jpg",
+      "overlap_pixels": 1029154,
+      "mae": 1.1374921798706055,
+      "correlation": 0.9984728085683936
+    },
+    {
+      "validation_image": "52000_20000_285_2091.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_291_2076.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9795780181884766,
+      "max_overlap_train": "52000_20000_291_2076.jpg",
+      "overlap_pixels": 1027162,
+      "mae": 1.5215827226638794,
+      "correlation": 0.9987759094487194
+    },
+    {
+      "validation_image": "44000_4000_3164_3247.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_4000_3184_3248.jpg",
+      "nearest_phash_hamming": 2,
+      "max_coordinate_overlap_fraction": 0.9795112609863281,
+      "max_overlap_train": "44000_4000_3184_3248.jpg",
+      "overlap_pixels": 1027092,
+      "mae": 1.1243257522583008,
+      "correlation": 0.9983795906814238
+    },
+    {
+      "validation_image": "52000_20000_3110_1267.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_3101_1280.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.9786272048950195,
+      "max_overlap_train": "52000_20000_3101_1280.jpg",
+      "overlap_pixels": 1026165,
+      "mae": 1.6719439029693604,
+      "correlation": 0.9967519989644346
+    },
+    {
+      "validation_image": "52000_20000_1048_3763.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_1064_3769.jpg",
+      "nearest_phash_hamming": 4,
+      "max_coordinate_overlap_fraction": 0.978607177734375,
+      "max_overlap_train": "52000_20000_1064_3769.jpg",
+      "overlap_pixels": 1026144,
+      "mae": 1.5057694911956787,
+      "correlation": 0.9993103249051073
+    },
+    {
+      "validation_image": "52000_20000_728_2886.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_723_2903.jpg",
+      "nearest_phash_hamming": 6,
+      "max_coordinate_overlap_fraction": 0.9785966873168945,
+      "max_overlap_train": "52000_20000_723_2903.jpg",
+      "overlap_pixels": 1026133,
+      "mae": 1.4507673978805542,
+      "correlation": 0.9991556679623322
+    },
+    {
+      "validation_image": "52000_20000_1203_2147.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_1199_2165.jpg",
+      "nearest_phash_hamming": 6,
+      "max_coordinate_overlap_fraction": 0.9785842895507812,
+      "max_overlap_train": "52000_20000_1199_2165.jpg",
+      "overlap_pixels": 1026120,
+      "mae": 1.6699391603469849,
+      "correlation": 0.9981021021251952
+    },
+    {
+      "validation_image": "52000_20000_463_3374.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "52000_20000_441_3374.jpg",
+      "nearest_phash_hamming": 8,
+      "max_coordinate_overlap_fraction": 0.978515625,
+      "max_overlap_train": "52000_20000_441_3374.jpg",
+      "overlap_pixels": 1026048,
+      "mae": 1.4371205568313599,
+      "correlation": 0.9992748461366727
+    },
+    {
+      "validation_image": "44000_16000_1359_732.jpg",
+      "exact_sha256_match": false,
+      "nearest_phash_train": "44000_16000_1373_741.jpg",
+      "nearest_phash_hamming": 2,
+      "max_coordinate_overlap_fraction": 0.9776592254638672,
+      "max_overlap_train": "44000_16000_1373_741.jpg",
+      "overlap_pixels": 1025150,
+      "mae": 1.6001372337341309,
+      "correlation": 0.9954350920233439
+    }
+  ]
+}

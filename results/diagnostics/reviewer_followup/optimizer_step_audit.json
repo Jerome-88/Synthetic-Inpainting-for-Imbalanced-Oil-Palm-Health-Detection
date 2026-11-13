@@ -1,0 +1,39 @@
+{
+  "ultralytics_version": "8.4.41",
+  "batch": 8,
+  "nbs": 64,
+  "warmup_epochs": 3.0,
+  "close_mosaic": 10,
+  "conditions": {
+    "A": {
+      "images": 1803,
+      "epochs": 31,
+      "batches_per_epoch": 226,
+      "total_batches": 7006,
+      "reconstructed_optimizer_steps": 999,
+      "mosaic_active_epochs": 21
+    },
+    "A-step": {
+      "images": 1803,
+      "epochs": 60,
+      "batches_per_epoch": 226,
+      "total_batches": 13560,
+      "reconstructed_optimizer_steps": 1818,
+      "mosaic_active_epochs": 50
+    },
+    "B/C/D-ROS": {
+      "images": 3516,
+      "epochs": 31,
+      "batches_per_epoch": 440,
+      "total_batches": 13640,
+      "reconstructed_optimizer_steps": 1946,
+      "mosaic_active_epochs": 21
+    }
+  },
+  "A_step_vs_larger": {
+    "batch_difference": -80,
+    "batch_difference_percent_of_larger": -0.5865102639296188,
+    "optimizer_step_difference": -128,
+    "optimizer_step_difference_percent_of_larger": -6.5775950668037
+  }
+}

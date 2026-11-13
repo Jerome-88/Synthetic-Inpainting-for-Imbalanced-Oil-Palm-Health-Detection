@@ -1,47 +1,100 @@
-# Dataset images (jutaan file, puluhan GB -- gak cocok buat git)
-/data/
+# Public research repository: include only final reproducibility files.
+# Everything else is ignored, including data, weights, runs, Office files,
+# archives, presentations, reviewer correspondence, caches and local settings.
+/*
 
-# Training outputs (weights, prediction images, dll -- besar)
-/runs/
+!/docs/
+/docs/*
+!/notebooks/
+/notebooks/*
+!/results/
+/results/*
+!/scripts/
+/scripts/*
+!/submission/
+/submission/*
+!/results/diagnostics/
+/results/diagnostics/*
+!/results/faculty_revision/
+/results/faculty_revision/*
+!/results/manifests/
+/results/manifests/*
+!/results/metrics/
+/results/metrics/*
+!/submission/anonymous_supplement/
+/submission/anonymous_supplement/*
+!/results/diagnostics/reviewer_followup/
+/results/diagnostics/reviewer_followup/*
+!/results/faculty_revision/manual_audit_60/
+/results/faculty_revision/manual_audit_60/*
+!/results/faculty_revision/pixel_edit_verification/
+/results/faculty_revision/pixel_edit_verification/*
+!/results/metrics/additional_controls/
+/results/metrics/additional_controls/*
+!/results/metrics/multiseed_e31/
+/results/metrics/multiseed_e31/*
+!/submission/anonymous_supplement/protocol/
+/submission/anonymous_supplement/protocol/*
+!/submission/anonymous_supplement/provenance/
+/submission/anonymous_supplement/provenance/*
+!/results/faculty_revision/manual_audit_60/ratings/
+/results/faculty_revision/manual_audit_60/ratings/*
+!/results/faculty_revision/manual_audit_60/repeat1_analysis/
+/results/faculty_revision/manual_audit_60/repeat1_analysis/*
 
-# Model weights
-/weights/
-*.pt
+# Final code, generation notebooks, protocols and evidence.
+!/.gitignore
+!/README.md
+!/docs/dataset_provenance.md
+!/docs/multiseed_e31_results.md
+!/docs/pipeline_reconstruction_synthetic_generation.md
+!/notebooks/01_generate_inpainting_batches.ipynb
+!/notebooks/02_build_synthetic_dataset.ipynb
+!/notebooks/04_build_external_validation_set.ipynb
+!/scripts/build_a2b2_datasets.py
+!/scripts/build_expC_control.py
+!/scripts/build_real_minority_oversampling_control.py
+!/scripts/build_synthetic_selection_manifest.py
+!/scripts/build_dataset_provenance.py
+!/scripts/train_multiseed_added.py
+!/scripts/train_additional_controls.py
+!/scripts/evaluate_multiseed.py
+!/scripts/evaluate_additional_controls.py
+!/scripts/audit_split_and_crossdomain.py
+!/scripts/analyze_pixel_edit_verification.py
+!/scripts/fix_mismanaged_labels.py
+!/results/metrics/multiseed_e31/aggregate.json
+!/results/metrics/multiseed_e31/all_runs.json
+!/results/metrics/additional_controls/aggregate.json
+!/results/metrics/additional_controls/all_runs.json
+!/results/manifests/README.md
+!/results/manifests/synthetic_selection_manifest.csv
+!/results/manifests/synthetic_selection_summary.json
+!/results/manifests/real_minority_oversampling_manifest.csv
+!/results/manifests/real_minority_oversampling_summary.json
+!/results/diagnostics/reviewer_followup/optimizer_step_audit.json
+!/results/diagnostics/reviewer_followup/site2_train_val_overlap_summary.json
+!/results/diagnostics/reviewer_followup/site2_train_val_overlap_audit.csv
+!/results/diagnostics/reviewer_followup/site1_crossdomain_diagnostics.json
+!/results/diagnostics/reviewer_followup/synthetic_fidelity_detector_audit.json
+!/results/faculty_revision/pixel_edit_verification/pixel_edit_summary.json
+!/results/faculty_revision/pixel_edit_verification/pixel_edit_summary.md
+!/results/faculty_revision/pixel_edit_verification/pixel_metrics_per_converted_box.csv
+!/results/faculty_revision/pixel_edit_verification/pixel_metrics_per_image.csv
+!/results/faculty_revision/manual_audit_60/ratings/manual_audit_R1.csv
+!/results/faculty_revision/manual_audit_60/ratings/manual_audit_R1_repeat1.csv
+!/results/faculty_revision/manual_audit_60/repeat1_analysis/paired_ratings.csv
+!/results/faculty_revision/manual_audit_60/repeat1_analysis/repeat_comparison.json
+!/results/faculty_revision/manual_audit_60/repeat1_analysis/repeat_comparison.md
+!/submission/anonymous_supplement/protocol/generation_protocol.md
+!/submission/anonymous_supplement/provenance/dataset_provenance.json
+!/submission/anonymous_supplement/provenance/dataset_provenance.md
 
-# Paper sumber (hak cipta -- Zheng et al. 2021, Thapa et al. 2025) + hasil ekstraksi teksnya
-*.pdf
-docs/references/
-
-# Briefing internal untuk dosen -- bukan buat repo publik
-docs/BRIEFING_UNTUK_DOSEN.md
-docs/BRIEFING_UNTUK_DOSEN.docx
-docs/hasil.docx
-
-# Log training mentah
-/results/logs/
-*.log
-
-# File scratch/percobaan, bukan bagian dari eksperimen
-/scratch/
-
-# Environment lokal
-.conda/
-__pycache__/
+# Always exclude local secrets and generated binaries.
+**/__pycache__/
+**/.ipynb_checkpoints/
 *.pyc
-.ipynb_checkpoints/
-
-# OS
-.DS_Store
-
-# Claude Code session-local config
-.claude/
-
-# Microsoft Office temp/lock files
+*.pt
+.env
+.env.*
 ~$*
-
-# IEEE paper build artifacts: original template (redistribution status unclear)
-# and the namespace-fixed intermediate copy (regenerated by scripts/build_ieee_paper.py).
-# The final assembled paper (paper_assets/*.docx, the one WITHOUT this prefix) and
-# paper_assets/figures/ ARE meant to be tracked.
-paper_assets/conference-template-a4.docx
-paper_assets/_conference-template-fixed.docx

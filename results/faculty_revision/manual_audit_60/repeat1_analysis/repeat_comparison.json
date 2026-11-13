@@ -1,0 +1,184 @@
+{
+  "design": "Same-author repeat ratings of the same 60 images; not independent raters or 120 independent samples",
+  "prior_exposure": "First-pass outcomes and some sample-target mappings were disclosed before repeat rating",
+  "first_sha256": "0ee42217d897e665fbdd4487cbdbaa017a40a48c350116a2d634776441f662fa",
+  "repeat_sha256": "23f388a23298e6cee55e5756534a31b97ad20dd50a1040a47082ef9212f19a58",
+  "first": {
+    "Dead": {
+      "n": 20,
+      "matches": 14,
+      "match_rate": 0.7,
+      "wilson95": [
+        0.4810271816464765,
+        0.8545227551323956
+      ],
+      "observed_counts": {
+        "Dead": 14,
+        "Smallish": 4,
+        "Unclear": 1,
+        "Mismanaged": 1
+      },
+      "quality_counts": {
+        "obvious_artifact": 5,
+        "plausible_change": 13,
+        "no_meaningful_change": 1,
+        "unclear": 1
+      }
+    },
+    "Mismanaged": {
+      "n": 20,
+      "matches": 12,
+      "match_rate": 0.6,
+      "wilson95": [
+        0.3865815007622531,
+        0.781193467627183
+      ],
+      "observed_counts": {
+        "Mismanaged": 12,
+        "Unclear": 2,
+        "Yellowish": 1,
+        "Dead": 2,
+        "Healthy": 2,
+        "Smallish": 1
+      },
+      "quality_counts": {
+        "no_meaningful_change": 8,
+        "plausible_change": 7,
+        "obvious_artifact": 2,
+        "unclear": 3
+      }
+    },
+    "Yellowish": {
+      "n": 20,
+      "matches": 3,
+      "match_rate": 0.15,
+      "wilson95": [
+        0.052368745896216595,
+        0.36041886474075696
+      ],
+      "observed_counts": {
+        "Smallish": 5,
+        "Mismanaged": 8,
+        "Unclear": 2,
+        "Dead": 2,
+        "Yellowish": 3
+      },
+      "quality_counts": {
+        "plausible_change": 14,
+        "no_meaningful_change": 4,
+        "unclear": 2
+      }
+    },
+    "Overall": {
+      "n": 60,
+      "matches": 29,
+      "match_rate": 0.48333333333333334,
+      "wilson95": [
+        0.36175049539732784,
+        0.6069218996740751
+      ],
+      "observed_counts": {
+        "Dead": 18,
+        "Smallish": 10,
+        "Mismanaged": 21,
+        "Unclear": 5,
+        "Yellowish": 4,
+        "Healthy": 2
+      },
+      "quality_counts": {
+        "obvious_artifact": 7,
+        "plausible_change": 34,
+        "no_meaningful_change": 13,
+        "unclear": 6
+      }
+    }
+  },
+  "repeat": {
+    "Dead": {
+      "n": 20,
+      "matches": 10,
+      "match_rate": 0.5,
+      "wilson95": [
+        0.2992980081982123,
+        0.7007019918017877
+      ],
+      "observed_counts": {
+        "Dead": 10,
+        "Yellowish": 6,
+        "Unclear": 1,
+        "Mismanaged": 3
+      },
+      "quality_counts": {
+        "plausible_change": 17,
+        "unclear": 1,
+        "obvious_artifact": 1,
+        "no_meaningful_change": 1
+      }
+    },
+    "Mismanaged": {
+      "n": 20,
+      "matches": 10,
+      "match_rate": 0.5,
+      "wilson95": [
+        0.2992980081982123,
+        0.7007019918017877
+      ],
+      "observed_counts": {
+        "Mismanaged": 10,
+        "Dead": 5,
+        "Yellowish": 4,
+        "Unclear": 1
+      },
+      "quality_counts": {
+        "plausible_change": 18,
+        "no_meaningful_change": 1,
+        "unclear": 1
+      }
+    },
+    "Yellowish": {
+      "n": 20,
+      "matches": 11,
+      "match_rate": 0.55,
+      "wilson95": [
+        0.34208534245034233,
+        0.7418021417443759
+      ],
+      "observed_counts": {
+        "Mismanaged": 7,
+        "Yellowish": 11,
+        "Dead": 2
+      },
+      "quality_counts": {
+        "plausible_change": 20
+      }
+    },
+    "Overall": {
+      "n": 60,
+      "matches": 31,
+      "match_rate": 0.5166666666666667,
+      "wilson95": [
+        0.39307810032592494,
+        0.6382495046026722
+      ],
+      "observed_counts": {
+        "Dead": 17,
+        "Yellowish": 21,
+        "Mismanaged": 20,
+        "Unclear": 2
+      },
+      "quality_counts": {
+        "plausible_change": 55,
+        "unclear": 2,
+        "no_meaningful_change": 2,
+        "obvious_artifact": 1
+      }
+    }
+  },
+  "class_changed": 28,
+  "class_consistency": 0.5333333333333333,
+  "within_rater_class_kappa": 0.3956834532374101,
+  "quality_changed": 25,
+  "repeat_notes": 0,
+  "mismatch_to_match": 10,
+  "match_to_mismatch": 8
+}
